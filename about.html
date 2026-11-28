@@ -23,36 +23,18 @@
     <!-- Favicon -->
     <link rel="icon" href="favicon.ico" />
 
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      crossorigin="anonymous"
-    />
-
-    <!-- Bootstrap JS -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"
-      crossorigin="anonymous"
-    ></script>
-
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@1,700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Mate+SC&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Custom Styles -->
-    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Site styles & scripts -->
+    <link rel="stylesheet" href="css/style.css" />
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="js/main.js" defer></script>
 
     <!-- Open Graph Tags -->
     <meta property="og:title" content="WYNES CONSULTING - About Us" />
@@ -69,71 +51,60 @@
   </head>
 
   <body>
-    <section class="top-section">
-      <div class="container-fluid">
-        <div class="logo-div">
-          <img class="logo" src="images/logo.svg" alt="WYNES CONSULTING Logo" />
-          <h1 class="logo-txt">WYNES CONSULTING</h1>
-          <span class="logo-text-sub h6"
-            >Oral Health Research Designing & Data Analysis</span
-          >
+    <!-- ================= HEADER ================= -->
+    <header class="site-header top-section">
+      <div class="wrap header-inner">
+        <div class="brand logo-div">
+          <a href="index.html">
+            <img class="logo" src="images/logo.svg" alt="WYNES CONSULTING Logo" width="76" height="76" />
+          </a>
+          <h1 class="logo-txt sr-only">WYNES CONSULTING</h1>
+          <span class="logo-text-sub sr-only">Oral Health Research Designing &amp; Data Analysis</span>
         </div>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="nav" id="navbarNavDropdown" aria-label="Main">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html" aria-current="page">ABOUT US</a></li>
+            <li><a href="organization.html">ORGANIZATION</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="contactus.html">CONTACT US</a></li>
+          </ul>
+        </nav>
       </div>
+    </header>
 
-      <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container-fluid">
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-auto-close="true"
-            data-bs-target="#navbarNavDropdown"
-            aria-controls="navbarNavDropdown"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNavDropdown">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a
-                  class="nav-link active home-padding"
-                  aria-current="page"
-                  href="index.html"
-                  >HOME</a
-                >
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link padd" href="about.html">ABOUT US</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link padd" href="organization.html"
-                  >ORGANIZATION</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link padd" href="services.html">SERVICES</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link padd" href="contactus.html">CONTACT US</a>
-              </li>
-            </ul>
-          </div>
+    <main>
+      <!-- ================= PAGE BANNER ================= -->
+      <section class="page-banner">
+        <div class="wrap reveal">
+          <div class="banner-rule" aria-hidden="true"></div>
+          <h1 class="about-h1">About Us:</h1>
         </div>
-      </nav>
-    </section>
+      </section>
 
-    <section class="about-section-1" id="ABOUT">
-      <div class="container-fluid">
-        <div class="row about-padding">
-          <div class="col-lg-12 col-md-12 col-sm-12 text-left">
-            <h1 class="about-h1">About Us:</h1>
-            <h2 class="about-h2">Company Overview</h2>
-            <p class="about-para-1">
+      <!-- ================= ABOUT CONTENT ================= -->
+      <section class="section section-soft about-section-1" id="ABOUT">
+        <div class="wrap about-layout">
+          <article class="card reveal">
+            <div class="icon-chip" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18" /><path d="M5 21V8l7-4 7 4v13" /><path d="M9 21v-6h6v6" /><path d="M9 11h.01M15 11h.01" /></svg>
+            </div>
+            <h2 class="card-title about-h2">Company Overview</h2>
+            <p class="prose about-para-1">
               We are a registered company
               <span><strong>(EIN #30-0643210)</strong></span> mainly providing
-              oral health research designing & data analysis services to our
+              oral health research designing &amp; data analysis services to our
               clients; individuals or organizations, in private and governmental
               sectors. Our services include supporting research project
               management, honing analytical skills, data entry, and enhancing
@@ -141,50 +112,78 @@
               scientific writing skills and appropriate placement of their
               research.
             </p>
+          </article>
+
+          <!-- Decorative illustration: manuscript + analysis -->
+          <div class="about-aside reveal" aria-hidden="true">
+            <svg viewBox="0 0 280 300" focusable="false">
+              <rect x="30" y="20" width="170" height="220" rx="16" fill="#fff" stroke="#d5dde7" />
+              <rect x="52" y="46" width="96" height="10" rx="5" fill="#0b2239" opacity=".85" />
+              <rect x="52" y="68" width="126" height="7" rx="3.5" fill="#c9d3de" />
+              <rect x="52" y="84" width="118" height="7" rx="3.5" fill="#c9d3de" />
+              <rect x="52" y="100" width="126" height="7" rx="3.5" fill="#c9d3de" />
+              <rect x="52" y="116" width="84" height="7" rx="3.5" fill="#c9d3de" />
+              <g fill="#0b7a75"><rect x="56" y="186" width="16" height="34" rx="4" opacity=".55" /><rect x="80" y="170" width="16" height="50" rx="4" opacity=".7" /><rect x="104" y="178" width="16" height="42" rx="4" opacity=".55" /><rect x="128" y="152" width="16" height="68" rx="4" /></g>
+              <rect x="120" y="120" width="140" height="150" rx="16" fill="#0b2239" />
+              <circle cx="190" cy="180" r="38" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="14" />
+              <circle cx="190" cy="180" r="38" fill="none" stroke="#4fc3b6" stroke-width="14" stroke-dasharray="160 240" transform="rotate(-90 190 180)" stroke-linecap="round" />
+              <circle cx="190" cy="180" r="38" fill="none" stroke="#7ab648" stroke-width="14" stroke-dasharray="50 240" stroke-dashoffset="-170" transform="rotate(-90 190 180)" stroke-linecap="round" />
+              <rect x="146" y="238" width="88" height="8" rx="4" fill="rgba(255,255,255,.3)" />
+            </svg>
           </div>
         </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer footer" id="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <h6 class="footer-label footer-h1">CONTACT US</h6>
+            <div class="footer-contacts">
+              <div class="fc">
+                <span class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></svg></span>
+                <div>
+                  <h5>ADDRESS</h5>
+                  <p class="footer-p">1305 Apple Drive, Mechanicsburg, PA 17055, USA.</p>
+                </div>
+              </div>
+              <div class="fc">
+                <span class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" /></svg></span>
+                <div>
+                  <h5>PHONE</h5>
+                  <p><a href="tel:+17175715174">+1 717 571 5174</a></p>
+                </div>
+              </div>
+              <div class="fc">
+                <span class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg></span>
+                <div>
+                  <h5>EMAIL</h5>
+                  <p><a href="mailto:ahwyne@gmail.com">ahwyne@gmail.com</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer">
+            <ul>
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="about.html">ABOUT US</a></li>
+              <li><a href="organization.html">ORGANIZATION</a></li>
+              <li><a href="services.html">SERVICES</a></li>
+              <li><a href="contactus.html">CONTACT US</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <p>WYNES CONSULTING @ <span class="js-year">2023</span>. All Rights Reserved</p>
+          <img class="footer-logo" src="images/logo.svg" alt="" width="44" height="44" loading="lazy" />
+        </div>
       </div>
-    </section>
+    </footer>
 
     <script src="papd.js" charset="utf-8"></script>
   </body>
-
-  <footer id="footer">
-    <div class="footer">
-      <h6 class="text-color footer-h1">CONTACT US</h6>
-      <div class="container-fluid">
-        <div class="row footer-pad">
-          <div class="col-lg-4 col-md-12 col-sm-12">
-            <h5 class="text-color">ADDRESS</h5>
-            <p class="text-color footer-p">
-              1305 Apple Drive, Mechanicsburg, PA 17055, USA.
-            </p>
-          </div>
-          <div class="col-lg-4 col-md-12 col-sm-12">
-            <h5 class="text-color">PHONE</h5>
-            <p class="text-color">+1 717 571 5174</p>
-          </div>
-          <div class="col-lg-4 col-md-12 col-sm-12">
-            <h5 class="text-color">EMAIL</h5>
-            <p class="text-color">ahwyne@gmail.com</p>
-          </div>
-          <center>
-            <hr
-              style="
-                height: 3px;
-                border-width: 0;
-                color: white;
-                background-color: white;
-                margin-bottom: 70px;
-                margin-top: 40px;
-              "
-            />
-            <p class="text-color">
-              WYNES CONSULTING @ 2023. All Rights Reserved
-            </p>
-          </center>
-        </div>
-      </div>
-    </div>
-  </footer>
 </html>
